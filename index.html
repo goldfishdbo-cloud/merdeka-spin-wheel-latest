@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Merdeka 2025 • Spin & Win Rebate</title>
+  <meta name="description" content="Merdeka 2025 Spin & Win — Celebrate Malaysia's Independence with exclusive rebates!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bunting" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1>🇲🇾 Merdeka 2025 • Spin & Win</h1>
+        <p class="sub">Celebrate Malaysia’s Independence with exclusive rebates & free credit.</p>
+        <ul class="badges">
+          <li><span class="pill blue">Ends 31 Aug 2025</span></li>
+        </ul>
+      </div>
+      <div class="hero-right glossy-card">
+        <div class="pointer" aria-hidden="true">
+          <svg viewBox="0 0 80 80" class="pointer-svg">
+            <path d="M40 0 L60 40 L20 40 Z" fill="#ffd100" stroke="#8c6a10" stroke-width="3"/>
+            <circle cx="40" cy="46" r="6" fill="#8c6a10"/>
+          </svg>
+        </div>
+        <canvas id="wheel" width="360" height="360" aria-label="Spin wheel" class="wheel-canvas"></canvas>
+        <button id="spinBtn" class="btn">SPIN NOW</button>
+        <p id="result" class="result" role="status" aria-live="polite"></p>
+        <small class="hint">Tip: Special promo link = preselected prize 🎁</small>
+      </div>
+    </div>
+  </header>
+  <footer class="container footer">© Merdeka 2025 Promo</footer>
+  <script src="script.js"></script>
+</body>
+</html>

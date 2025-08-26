@@ -1,0 +1,8 @@
+{
+  "name": "merdeka-2025-pointer-v3",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
